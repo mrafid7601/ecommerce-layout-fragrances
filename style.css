@@ -1,0 +1,22 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.topbar{
+background-color: black;
+padding: 10px;
+}
+
+.topbar a{
+    color: orange;
+    font-size: 15px;
+}
+
+footer a:hover {
+
+    color: orange !important;
+
+}
